@@ -1,7 +1,139 @@
 {
-  "generated_utc": "2026-11-29T19:22:01.813442+00:00",
+  "generated_utc": "2026-11-30T01:58:25.915814+00:00",
   "status": "RAW_NEWS_NOT_VERIFIED",
   "articles": [
+    {
+      "title": "Oil heads for first monthly loss in five on Middle East exports - Hilton Head Island Packet",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM3U0bS0zRzZCcTZRU3cxSnVNUXBOVUVpeHVaR2tRQ09iU3BCM1c2MklGRkJtaVgyR080Rkl4LV9mSDhrYVJrUkFPazB5TXhySFJrc1lJbUswaEoycWJfUkMwMHJ6dVYxR19uWnhKZ2pqZkIyRFo2ZVd6cVVhSEdTNTgzaw?oc=5",
+      "source": "Hilton Head Island Packet",
+      "published_utc": "2026-11-30T01:53:07+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Oil heads for first monthly loss in five on Middle East exports - Hilton Head Island Packet",
+      "title_id": "Oil heads for first monthly loss in five on Middle East exports - Hilton Head Island Packet",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "SpaceX Denies Iran Used Starlink Against US Forces; Pentagon Has No Record of CENTCOM Report - Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZjhQNTlnTlZON2k2TlRHR0NHLTJTVEVnclM0bC1tWGpsZ1dyQjJOa1o4QTYzNzMyVVpsRGtDTzJNaG9hUzZUdTJPMk5oSDdIZTVXMFM4UUtUbmtiVUVBVU9ZU2pxQ3JiaFdJWGkwak5XeUQzUHFVRHBucjJyU3ZPLUFsc2lGWmI4ZVJNYTBtRzBDNE5IZTI5b2RsNzFWVHhTMWpUb2xid0hnRkdnQTFFOVBGRUlPLXpRUWNZc05OUnhudDRranZuRkhlYlJxcWVGTjZ5TEtTWG93Mms?oc=5",
+      "source": "Tech Times",
+      "published_utc": "2026-11-30T01:10:54+00:00",
+      "query": "\"Iran\" \"Pentagon\" military",
+      "verification": "unverified",
+      "title_original": "SpaceX Denies Iran Used Starlink Against US Forces; Pentagon Has No Record of CENTCOM Report - Tech Times",
+      "title_id": "SpaceX Denies Iran Used Starlink Against US Forces; Pentagon Has No Record of CENTCOM Report - Tech Times",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX - TRT World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tTjNaX1Rad19VYmpNYzhfWEZDeFEyQTNYU1hLZ1FaWUgtWmJjTmlWZ0gyemEwRlhDLUhOb2tUalpabGdpZFprNnRIaDhmek1uX0paR19TenQ?oc=5",
+      "source": "TRT World",
+      "published_utc": "2026-11-29T23:42:18+00:00",
+      "query": "\"Iran\" \"Pentagon\" military",
+      "verification": "unverified",
+      "title_original": "Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX - TRT World",
+      "title_id": "Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX - TRT World",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "'It Never Happened:' Elon Musk's SpaceX and Pentagon Deny WaPo Report that Iran Used Starlink to Target Americans - Breitbart",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWWlBWWxnMlAxYjcxVThXeW83NXhFaWNSa0d6RkszWUEzUGVqTUZKNC04VVNmdUVaSEp5T1lXMDVOMmFWSmZ6RVpDeFhJNzc2U2J3blZDSHBIMUpFSW5URk5PZzhnakNRMkFYUGhNNWNpUGJ2bXNadkZUd1Y2X0YtYUxJOGN5MXFjdkl2YU5ZTnFZb3ZYakI2OUtLN1J3QnJQajMycE02RlRGdFlDNWJxRXNMd2owWnhYSWJpc1k1d0ZQWmtFNXRiVWFoZDdlbmxIbW1yaHAwY3hza253cnVJNF9XZzRGa0U?oc=5",
+      "source": "Breitbart",
+      "published_utc": "2026-11-29T23:07:23+00:00",
+      "query": "\"Iran\" \"Pentagon\" military",
+      "verification": "unverified",
+      "title_original": "'It Never Happened:' Elon Musk's SpaceX and Pentagon Deny WaPo Report that Iran Used Starlink to Target Americans - Breitbart",
+      "title_id": "'Itu Tidak Pernah Terjadi:' SpaceX dan Pentagon dari Elon Musk Menyangkal Laporan WaPo bahwa Iran Menggunakan Starlink untuk Menargetkan Orang Amerika - Breitbart",
+      "translation_status": "translated"
+    },
+    {
+      "title": "Shafaq News..IRGC: Third oil tanker strikes mine in Hormuz - شفق نيوز",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDlqZ3lkY3NURl9VTmJ5WHFPYUFJTGkxSV9oZFVvTGpQVVZyU0xManU3em5wS3Z5dFBPR04ySlpUam9hM3B6ZGh6OFVjSXlFOWd3dklLZWswaHV1dGhLSzlkMEdfcUVWQ3kzU2g0dnZ6dDROc0tBN0VYRndibnFXa01peHBYMURyRlE?oc=5",
+      "source": "شفق نيوز",
+      "published_utc": "2026-11-29T23:02:28+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Shafaq News..IRGC: Third oil tanker strikes mine in Hormuz - شفق نيوز",
+      "title_id": "Shafaq News..IRGC: Third oil tanker strikes mine in Hormuz - شفق نيوز",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlBoV1NrazlmM3BaQlZWM2pVR2NpTXlqTmYyVHpkUEhFXzVJUS1CSWVxT282RGZ6bC1ZLXRwUTJCOVRVaktDelRRdjFPbm05cUJSdDdRSWVqLWNfNWdtdHpUWnNYLVp5QktYN0VlYWZsaTlGejl4b0thSTFlZGFVYTl1N2x0NllKNWRyY2p1MmgxUWVQZ2NQcGV4N3R4RVdaMzQ0cS05eTJXakdWYlpDMU1WOE9uTUJwOGZoTg?oc=5",
+      "source": "Anadolu Ajansı",
+      "published_utc": "2026-11-29T22:31:55+00:00",
+      "query": "\"Iran\" \"Pentagon\" military",
+      "verification": "unverified",
+      "title_original": "Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX - Anadolu Ajansı",
+      "title_id": "Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX - Anadolu Ajansı",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Iran's Navy Says 2 Tankers Ablaze in Strait of Hormuz - ASHARQ AL-AWSAT English",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ19jeDdXaTR0cnJ1N3FpajE3aWxOa2laZkE0RkdOb1JGcTBzd3FCTFY5TS1RNnBMZ0JTMTdPR1BMWk9weGFUdkplYWdEc3VuaEpELThDNm01UXlWUEpVVm5zZWlZeC1ObTh6ekY2TEFtT01HbktySkxXMWt0elpmNFBjRjBTZFMxY0VueGRqVU0?oc=5",
+      "source": "ASHARQ AL-AWSAT English",
+      "published_utc": "2026-11-29T22:24:48+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Iran's Navy Says 2 Tankers Ablaze in Strait of Hormuz - ASHARQ AL-AWSAT English",
+      "title_id": "Angkatan Laut Iran Sebut 2 Kapal Tanker Terbakar di Selat Hormuz - ASHARQ AL-AWSAT Indonesia",
+      "translation_status": "translated"
+    },
+    {
+      "title": "Iran says third oil tanker caught fire after hitting mine in Strait of Hormuz - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3pja2ZfSVVpTnowWXdXSjNFc0J6Y1JsRUxOT0R1TWNsNHBPTEV6RGpoLUNLTDc4U2lkdVpvMmZWbFcxTHBVR2otaUJBdVRUV2h5LUtmY2tXTWotZXpnZHVmOXV6ckhjZm1OWWIxTlFNWTNrNE1OcmFjbmUxbHpHRzNQcjdRYk5xdFNVUTNLdFY2OWhuLTdjQXJKLXE3VEZESkdaYVp2a2VyS0tQVTV3bTlBR3RoNjA5czZhRzhtRQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "published_utc": "2026-11-29T21:18:44+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Iran says third oil tanker caught fire after hitting mine in Strait of Hormuz - Anadolu Ajansı",
+      "title_id": "Iran says third oil tanker caught fire after hitting mine in Strait of Hormuz - Anadolu Ajansı",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Strike on Iranian boat, two tanker explosions amid rising tensions in Strait of Hormuz - Tehran Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMF9CNnR0VmJxb3BRamUtR2ZqTEFTNkthRjhvbjhSZ0xsZF9LdFMtUnVDTzdLamNjX2l2MUVyNWc1aGJZNGJtbXJwTjg2Uk1qQVVHbDhIbVA3Zkx3WmpYM1FlUm8zSE1ZY0tvb1VhREZUYTYzV2Rjd0xtZnltM0lORDBRaV8xXzl5b3l1WjZXWDZObkM0WDl0Y016QkxrTlc3NEg2UnBmRkY?oc=5",
+      "source": "Tehran Times",
+      "published_utc": "2026-11-29T21:15:25+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Strike on Iranian boat, two tanker explosions amid rising tensions in Strait of Hormuz - Tehran Times",
+      "title_id": "Strike on Iranian boat, two tanker explosions amid rising tensions in Strait of Hormuz - Tehran Times",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Iran reports third oil tanker explosion near Strait of Hormuz - وكالة سبأ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oLWt2VVY3YUVYcVJiZExnOURlcS00NmRqRVlhWkpzMTVHUUFaQ0JCLTVLSTR2V2JoSXlhbmJyekJpZGRsVUgtODlhNkdUMnM?oc=5",
+      "source": "وكالة سبأ",
+      "published_utc": "2026-11-29T21:03:13+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Iran reports third oil tanker explosion near Strait of Hormuz - وكالة سبأ",
+      "title_id": "Iran reports third oil tanker explosion near Strait of Hormuz - وكالة سبأ",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Two Tankers Catch Fire In Hormuz; Iran Tightens Maritime Restrictions, Challenges US Blockade - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVklEMXZ5YkpPS29JZ1puc3RkX1NfRjA2V3g0SEU2bHVCaDJHeDE2VElHMk4wWTVOQzhNR0s3aDFSaWdnZW9vX3UxUFU2SWFOVGZRczZJLVhFdFk3REhJbmVxV3kwN2JoMGRfaUowdnRsSDFFSk96akZxWXpPT2U2OTZQU3oxSk9FQUVyT1g1b044ODdwcmdLb1hzclBlTXdsRXphclY1YkpkdDBQckd0UDNHenBvaVo1OUMzUkFyWXJSR0Nab2xWUjJ5TW9VRDZoWUxudVlJa2lkaXY4SGVqV2N3VDh3NzJWZzVaMUZGYldxaU45TzRmcDZrRloxaU4zamfSAYcCQVVfeXFMTjRCV2xGQmswbFZKeXgwemI1M0N1ajJqRG5tODVidy1DZnRJQk5KTGt6TThQSVY0VGwwNFU4YUhYMEs3aTJzcW1GTGNneGtUQ09Wdlo5Q2lmb243MF8xWGRaU1lBa0xVNDNWNWtQeDlyWGl1X1hpX01CbDltVVlMV3hWR09zTUZwXzZXQ2EtblNXY1YyM0diLUh1R09OYUExdFh4RDFkZkZPalppWTdDVEg0cjFRdS14NUpfZnpRN3dKN0JpLUY1WGtxWi0ycTVuSmd5Zlc0M1RfZU9wOVVzcFYwcnF0eGE0TnAtQTRuTTJ2cURRT2YwQlAtTU9yYnlBQkdPdkd2b0U?oc=5",
+      "source": "The Times of India",
+      "published_utc": "2026-11-29T20:40:55+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Two Tankers Catch Fire In Hormuz; Iran Tightens Maritime Restrictions, Challenges US Blockade - The Times of India",
+      "title_id": "Two Tankers Catch Fire In Hormuz; Iran Tightens Maritime Restrictions, Challenges US Blockade - The Times of India",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Third Tanker Catches Fire Near Ghannam Island in Strait of Hormuz - WANA News Agency",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWs1a3VBMGdUTzUtRzBPNko4UjIybWFvLWdEZVZ3WnJraHRkcVFOY2dWbWZQQzNkTzhEdjBhZ3VqWUFab016VlBweEJJY3drZkJXZWc0cG0wQmNDd29pWHZWT2wyd2hYNnFYaEVPMVVERFgzZm1SM1NydlNKT3EwaTRLck0yaXVFY1kzQlp3?oc=5",
+      "source": "WANA News Agency",
+      "published_utc": "2026-11-29T20:28:06+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Third Tanker Catches Fire Near Ghannam Island in Strait of Hormuz - WANA News Agency",
+      "title_id": "Third Tanker Catches Fire Near Ghannam Island in Strait of Hormuz - WANA News Agency",
+      "translation_status": "unavailable"
+    },
     {
       "title": "Two Tankers Hit Mines in Hormuz as Tehran Keeps Peace Proposal Open - Palestine Chronicle",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc04wb1ZRZi01Sm5OUWJWemV3LTFGWG9MY0pNbGlYZTdJcjktMm1MU0lWU2daX2xmbTB4NDlaQ3d5bUdhVmF0TkdXX2taaGR4Tk9TZ2h4dkJuVUJPMzdzMHVFS2M3QWNDdUhfN1BmZFpEM2hWOW02b3hlREM2ZlY5V1hsaHBfR21MaFdSR0p1eTRZMDZWbGxTckdlcldfRGJLSFBuX2t3?oc=5",
@@ -14,15 +146,15 @@
       "translation_status": "translated"
     },
     {
-      "title": "Iran’s currency hits another record low, and other Mideast news - WHEC.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXk3YVNIaEdhNk4xZk4zbGptZExBejlVQ2UtdXhoVzV1Y1Jac1d3VjhwdGQ2alIybHY2SHExcjY3TWx3V3IzX3dHYnRsZ3NNTm1YUFcxSElqYWloZ0t5WlZST2NFQklISWlhR3JTRVB5WVdnUGg0Z3hIZGZCdnVhVlk5YXViZ3NxOVRpR3VzWFh0VGtGdXJYYVFWYw?oc=5",
-      "source": "WHEC.com",
-      "published_utc": "2026-11-29T19:02:24+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmpIZnY3NFY2RkpXREY0VnYyYVhNck1DVmxGTmNnekpHOXFzNWt2dkRPT0ZiM2xYUGtwVWRkMEY5eWpMQlI5bUEtVGY3ZGttdXNfYVJBcFVTLXRMSVJnOUFuYXJGREZ4SkhWdFJ4WFF2Y0Rtd1ZxcjQxVkoyc1Bic2ttck85d9IBiwFBVV95cUxPa1pVLWstN1RkWG5Md0Q1UGlnblhHc2NLZmlpXzd4cWYtakVjV2gwSWVSTEMtQ1hSaXdHaW40WmZIN2RSMEdxR2FrQWl6QnJ5UFdmRC1RYTFsMTlkVDhWb0dzZWpFTDNQYUxmU2dVLXktS3VlaEtYbFFrTjJjcjVPdUI5Uno5REE5OFdr?oc=5",
+      "source": "CNBC",
+      "published_utc": "2026-11-29T18:43:29+00:00",
+      "query": "\"Iran\" \"Pentagon\" military",
       "verification": "unverified",
-      "title_original": "Iran’s currency hits another record low, and other Mideast news - WHEC.com",
-      "title_id": "Mata uang Iran kembali mencapai rekor terendah, dan berita Timur Tengah lainnya - WHEC.com",
-      "translation_status": "translated"
+      "title_original": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction - CNBC",
+      "title_id": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction - CNBC",
+      "translation_status": "unavailable"
     },
     {
       "title": "SpaceX rejects Iran Starlink report as Pentagon says it has \"no record\" of CENTCOM report - ANI News",
@@ -47,17 +179,6 @@
       "translation_status": "translated"
     },
     {
-      "title": "'It Never Happened:' Elon Musk's SpaceX and Pentagon Deny WaPo Report that Iran Used Starlink to Target Americans - Breitbart",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWWlBWWxnMlAxYjcxVThXeW83NXhFaWNSa0d6RkszWUEzUGVqTUZKNC04VVNmdUVaSEp5T1lXMDVOMmFWSmZ6RVpDeFhJNzc2U2J3blZDSHBIMUpFSW5URk5PZzhnakNRMkFYUGhNNWNpUGJ2bXNadkZUd1Y2X0YtYUxJOGN5MXFjdkl2YU5ZTnFZb3ZYakI2OUtLN1J3QnJQajMycE02RlRGdFlDNWJxRXNMd2owWnhYSWJpc1k1d0ZQWmtFNXRiVWFoZDdlbmxIbW1yaHAwY3hza253cnVJNF9XZzRGa0U?oc=5",
-      "source": "Breitbart",
-      "published_utc": "2026-11-29T17:59:09+00:00",
-      "query": "\"Iran\" \"Pentagon\" military",
-      "verification": "unverified",
-      "title_original": "'It Never Happened:' Elon Musk's SpaceX and Pentagon Deny WaPo Report that Iran Used Starlink to Target Americans - Breitbart",
-      "title_id": "'Itu Tidak Pernah Terjadi:' SpaceX dan Pentagon dari Elon Musk Menyangkal Laporan WaPo bahwa Iran Menggunakan Starlink untuk Menargetkan Orang Amerika - Breitbart",
-      "translation_status": "translated"
-    },
-    {
       "title": "JMIC: 17 Tankers Hit in Strait of Hormuz in November - ASHARQ AL-AWSAT English",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWFhlUEVqQXBMSDNKNy1wUVE1ZC1XWnJYTHZ0U3pfRFM3bDRaWm9yT056WGRVVldnbkRGaTNIVWd2U21FSzd4NnF6UGNlcEI2NnViSjl6eHZtUlZBVUNKQnpjWjZLeWxOQ0VxUVMwb1N5aVdUem9qQmxPSktjWFFjb3ZFaTZQcjFzMTBv?oc=5",
       "source": "ASHARQ AL-AWSAT English",
@@ -69,37 +190,15 @@
       "translation_status": "translated"
     },
     {
-      "title": "Iran's Navy Says 2 Tankers Ablaze in Strait of Hormuz - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHM1FGa2VwdW9LbU1tY1MzYzNRb1Q1QzhaTUgtZTRYSTRJWDgyNm5Na1dXcFRWRmdWRnFNZG9IYUdHWlVjdERHaXFYbE1QdXVibTNF?oc=5",
-      "source": "شبكة تواصل الإخبارية",
-      "published_utc": "2026-11-29T16:45:02+00:00",
+      "title": "Another 2 oil tankers hit mines, catch fire in Hormuz - TABNAK",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNzZQejEwVTJZTFozS2JkOURHTVlEcWZRM3NhWjJFbHFoRUw2eHlCU1FVX3NuS29TTTI3bWRhRXpRSXpIeFBQSHJBRjlsNDR5cDF3S3hqZGV3Mk5oNXhZbEc3NXVYYkE1VERMaThZMTNGd2lrYlJ2cVl4eVV2TnMxZHFJY0ZCc3p2OXlfOUJxYw?oc=5",
+      "source": "TABNAK",
+      "published_utc": "2026-11-29T15:33:04+00:00",
       "query": "\"Strait of Hormuz\" tanker",
       "verification": "unverified",
-      "title_original": "Iran's Navy Says 2 Tankers Ablaze in Strait of Hormuz - شبكة تواصل الإخبارية",
-      "title_id": "Angkatan Laut Iran Mengatakan 2 Kapal Tanker Terbakar di Selat Hormuz - Tawasul News Network",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran's Navy Says 2 Tankers Ablaze in Strait of Hormuz - ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ19jeDdXaTR0cnJ1N3FpajE3aWxOa2laZkE0RkdOb1JGcTBzd3FCTFY5TS1RNnBMZ0JTMTdPR1BMWk9weGFUdkplYWdEc3VuaEpELThDNm01UXlWUEpVVm5zZWlZeC1ObTh6ekY2TEFtT01HbktySkxXMWt0elpmNFBjRjBTZFMxY0VueGRqVU0?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published_utc": "2026-11-29T16:40:29+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran's Navy Says 2 Tankers Ablaze in Strait of Hormuz - ASHARQ AL-AWSAT English",
-      "title_id": "Angkatan Laut Iran Sebut 2 Kapal Tanker Terbakar di Selat Hormuz - ASHARQ AL-AWSAT Indonesia",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran says two oil tankers hit mines in Strait of Hormuz - Operativ Məlumat Mərkəzi",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRHM3U0s5WGI4NHpSLXZ2UHZwTkhjYWFhQk1sRm5VWjh0S3NaaXZSVTNjZFVVd2ZFaEpFVGhoOG52aW1zbF9EY3FWMjBhUzFXZWo1SUFKQlgyNk42eDV3eEFjZlRnTGpSaDVpeFdFSEpEbmkwVjJKYUhpNEh6UVNoUk5PQjhfampHb0JVUWFjTTJkTHZwNmc?oc=5",
-      "source": "Operativ Məlumat Mərkəzi",
-      "published_utc": "2026-11-29T16:07:30+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran says two oil tankers hit mines in Strait of Hormuz - Operativ Məlumat Mərkəzi",
-      "title_id": "Iran mengatakan dua kapal tanker minyak menabrak ranjau di Selat Hormuz - Pusat Informasi Operasional",
-      "translation_status": "translated"
+      "title_original": "Another 2 oil tankers hit mines, catch fire in Hormuz - TABNAK",
+      "title_id": "Another 2 oil tankers hit mines, catch fire in Hormuz - TABNAK",
+      "translation_status": "unavailable"
     },
     {
       "title": "Pentagon disputes report alleging Iran used Starlink against US forces - Yeni Safak English",
@@ -124,26 +223,15 @@
       "translation_status": "translated"
     },
     {
-      "title": "Iranian currency falls as country faces inflation surge - NewsNation",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPak5kRzhXSVhJY0RyVlJlZXZ6Wk4tbmVrekRaY3RLbmVVU1RKdWkwU0lBeVFPN2lrcVc2TjN4N1lKUW5RX3Y4TW1kSGQtbUd6ZEZTUk4yZ09OZlEyZFZ2WHlnQy1NWHEzMUZlaENHWVZOQ3RJa0pfZU5TWVZCejVPSmlvdmY3aHfSAYwBQVVfeXFMT1I0c211QXgzWk81RFFfYzljbk1lMndHTWtmVDdQWmFXdDJhNmdmbFpXU1F3aFdzXzNjTEgtbE5ldkRvcVprenk1bnJFT1NEZC05OFZoaUZTbjlTaVFWQUVNMm1BRnZZSnZVanMwbUg1aE5qQ1FCX1JEOHhQS3hNUHJPdlpYNVBaVVduTEI?oc=5",
-      "source": "NewsNation",
-      "published_utc": "2026-11-29T15:05:22+00:00",
+      "title": "UKMTO warns of further tanker attacks in Strait of Hormuz - Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2b010SDdUT0hRVGZ6VnRpU2Mzcmh3aVZuS1ZqVUVvb0FZU0p5ZFV6bjFyRlVzRUp5RFFZdDNKYld4aWlZaTdTcTdFZ0o?oc=5",
+      "source": "Iran International",
+      "published_utc": "2026-11-29T14:15:08+00:00",
       "query": "\"Strait of Hormuz\" tanker",
       "verification": "unverified",
-      "title_original": "Iranian currency falls as country faces inflation surge - NewsNation",
-      "title_id": "Mata uang Iran jatuh karena negara tersebut menghadapi lonjakan inflasi - NewsNation",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran says US drone struck fishing boat in Strait of Hormuz - Premium Times Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaS1PQ3JYVWExZUxUcXJUR0lQZlpsR0RObmRlczRSLWl0aEYyYmFpWVhId2cwUWdwclk2VXc3U25tOHVyOHpySWJ5UjIxR3JkYUMzOXM0V0gzaENwU1MwTHZKbElvdVZ6czFyYzVfRW5BVnZTZGQ5YWtYT2liSWNyUEtpTTZxMGY3ekdlR2RCbFVoRU01S3V6VWc2SUhST2NKT3NpUDVwYW1pQQ?oc=5",
-      "source": "Premium Times Nigeria",
-      "published_utc": "2026-11-29T14:20:26+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran says US drone struck fishing boat in Strait of Hormuz - Premium Times Nigeria",
-      "title_id": "Iran mengatakan drone AS menabrak kapal nelayan di Selat Hormuz - Premium Times Nigeria",
-      "translation_status": "translated"
+      "title_original": "UKMTO warns of further tanker attacks in Strait of Hormuz - Iran International",
+      "title_id": "UKMTO warns of further tanker attacks in Strait of Hormuz - Iran International",
+      "translation_status": "unavailable"
     },
     {
       "title": "Iran's IRGC says 2 \"violating\" oil tankers exploded after hitting mines in Hormuz Strait - 巴士的報",
@@ -154,17 +242,6 @@
       "verification": "unverified",
       "title_original": "Iran's IRGC says 2 \"violating\" oil tankers exploded after hitting mines in Hormuz Strait - 巴士的報",
       "title_id": "IRGC Iran mengatakan 2 kapal tanker minyak yang \"melanggar\" meledak setelah menabrak ranjau di Selat Hormuz - Laporan Bus",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran’s Army Says US Drone Struck Fishing Boat Off Hormuz, 1 Missing - https://houseofsaud.com/",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HbGd1Ni1ObFU2c3lrY0l2VmdONUVyYy1BWXVJa3g4OVdGYlVWOWVSYlRXeHlCSmxZZ1VWWEJKY0Q5Skc0SDRHSFFPLV9ZQ2J6TXhkd3V1c3JSUGNlNGlUaDRaWXNUUDBkdXRQcTI3TEdqbmVV?oc=5",
-      "source": "https://houseofsaud.com/",
-      "published_utc": "2026-11-29T13:40:39+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran’s Army Says US Drone Struck Fishing Boat Off Hormuz, 1 Missing - https://houseofsaud.com/",
-      "title_id": "Tentara Iran Mengatakan Drone AS Menabrak Kapal Nelayan di Hormuz, 1 Hilang - https://houseofsaud.com/",
       "translation_status": "translated"
     },
     {
@@ -234,6 +311,17 @@
       "translation_status": "translated"
     },
     {
+      "title": "Iranian currency falls as country faces inflation surge - NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPak5kRzhXSVhJY0RyVlJlZXZ6Wk4tbmVrekRaY3RLbmVVU1RKdWkwU0lBeVFPN2lrcVc2TjN4N1lKUW5RX3Y4TW1kSGQtbUd6ZEZTUk4yZ09OZlEyZFZ2WHlnQy1NWHEzMUZlaENHWVZOQ3RJa0pfZU5TWVZCejVPSmlvdmY3aHfSAYwBQVVfeXFMT1I0c211QXgzWk81RFFfYzljbk1lMndHTWtmVDdQWmFXdDJhNmdmbFpXU1F3aFdzXzNjTEgtbE5ldkRvcVprenk1bnJFT1NEZC05OFZoaUZTbjlTaVFWQUVNMm1BRnZZSnZVanMwbUg1aE5qQ1FCX1JEOHhQS3hNUHJPdlpYNVBaVVduTEI?oc=5",
+      "source": "NewsNation",
+      "published_utc": "2026-11-29T12:21:14+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Iranian currency falls as country faces inflation surge - NewsNation",
+      "title_id": "Mata uang Iran jatuh karena negara tersebut menghadapi lonjakan inflasi - NewsNation",
+      "translation_status": "translated"
+    },
+    {
       "title": "Shafaq News..IRGC reports two tanker explosions in Strait of Hormuz - شفق نيوز",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXFpYTZTd0FLT2wyMm1veXQ4Njgtc1pHVkc1R09oZDlzYUV1SmRaVFIxTkxiLUhmTTFKRjVhWUhGbnFGOE1WQ1lPWDBKaFJsa0hVdGtMUW9RWHMyMXhTdTRtQ1JDWTdBVFNKZ2ZVbzYzM0c2NzZlejZQRFNfRURwZHJzOW0yS3dHaEpIanlhRnFoUQ?oc=5",
       "source": "شفق نيوز",
@@ -278,15 +366,26 @@
       "translation_status": "translated"
     },
     {
-      "title": "Two Tankers Explode in Strait of Hormuz - Tasnim",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQW1SUGdWVDNvdVdoWWRVTWhnVlFwZzB3bXVnOEk5UjRpdF8tUGxFQXJLY3dKTjdBR0lYbFp4bEVLT19BVHI4cjBhUDVEM2M0Q21JUVJjMzAtSzZOdy1zblphT3ZMR01sMzcwTmNzVExqTlNNY0kxZnJ6Y2V3UVJkMjFidkNxekhYbGpRTWFBLTA2dkxxWE1r0gGcAUFVX3lxTFBZcW1QM19SUWVKeHhDU1dUZVFWNzJzU0NGbWs0SDRmNVl0RFNtMHVseHZkcWJXREQ3cHdfeHFtSndMSUMycmxUS2FRTDc3RHp1MEZ1eWlqRG1SV1lMWlN0VXd3dGJ3bU5GNVVUdDFrMzE0ZGZEZkVGOUszWmVka2RRTmd6dGYtMFdkQTZJenB1X1U0RnpDMmR4aE9naw?oc=5",
-      "source": "Tasnim",
-      "published_utc": "2026-11-29T11:10:20+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
+      "title": "Iran Used SpaceX’s Starlink in Attacks on US Forces, WP Reports - Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tTU95NnZlOXo2U1hTd3VLRTdPVzBLOHZ2RXhGMmtWQUpxLThyV29CT2Y5MVU1ZnFsa0tRVkc0OVlGSXNka2ZpOGF3cw?oc=5",
+      "source": "Kyiv Post",
+      "published_utc": "2026-11-29T11:28:58+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
       "verification": "unverified",
-      "title_original": "Two Tankers Explode in Strait of Hormuz - Tasnim",
-      "title_id": "Dua Kapal Tanker Meledak di Selat Hormuz - Tasnim",
-      "translation_status": "translated"
+      "title_original": "Iran Used SpaceX’s Starlink in Attacks on US Forces, WP Reports - Kyiv Post",
+      "title_id": "Iran Used SpaceX’s Starlink in Attacks on US Forces, WP Reports - Kyiv Post",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "WP: Iran has used Starlink against the US. The Pentagon and SpaceX deny this - Il Sole 24 ORE",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEF3R0lGNVppUHE1bVR0YkxzNXlrWUJXRVk3VFFRejJVbDNtVXBqTmNxTDNQcDZTSDlwNE5sam92VFBlYXFzUms0S3ZDQm5UQlpzc2ZQeDlMZGlYcHg3cUxiQ3lIYUtqUk9TclMyVy1UY1NFMVNHR0oyZ2lMNG54UXpTendnalU3RkFfTkZ5bld3OXpSdGxQTHhlSUo?oc=5",
+      "source": "Il Sole 24 ORE",
+      "published_utc": "2026-11-29T11:19:34+00:00",
+      "query": "\"Iran\" \"Pentagon\" military",
+      "verification": "unverified",
+      "title_original": "WP: Iran has used Starlink against the US. The Pentagon and SpaceX deny this - Il Sole 24 ORE",
+      "title_id": "WP: Iran has used Starlink against the US. The Pentagon and SpaceX deny this - Il Sole 24 ORE",
+      "translation_status": "unavailable"
     },
     {
       "title": "Two tankers hit naval mines in Strait of Hormuz - A News",
@@ -331,6 +430,17 @@
       "title_original": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz - Anadolu Ajansı",
       "title_id": "Iran mengatakan 2 kapal tanker minyak yang 'melanggar' menabrak ranjau laut dan terbakar di Selat Hormuz - Anadolu Ajansı",
       "translation_status": "translated"
+    },
+    {
+      "title": "2 oil tankers hit naval mines in Strait of Hormuz, Iranian media says - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3N6VzR1ZnV0U2V2X3FQZ2hQbWVObUQ1cHhtLVQ3RjloRkM2WnczOU01VzFDd3FWdWhhaFVNajVCLTI0TXFhdl8xVU5KaEptZ3daNi1kbHZJbHNpRVVsOEhFdzJzOW56VHZ3SEwwMzZXeW1GclJQWGRpcTRNVGFGd0I1dHVZdGtsTUNxV1FJVU1QRExHMkpDTHo0Y2taajRhLTVnOVZjbFZuVDZxQUJoemNJbG0?oc=5",
+      "source": "The Times of Israel",
+      "published_utc": "2026-11-29T10:36:04+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "2 oil tankers hit naval mines in Strait of Hormuz, Iranian media says - The Times of Israel",
+      "title_id": "2 oil tankers hit naval mines in Strait of Hormuz, Iranian media says - The Times of Israel",
+      "translation_status": "unavailable"
     },
     {
       "title": "Iran's Revolutionary Guards: Two oil tankers hit in Strait of Hormuz - Ynetnews",
@@ -402,7 +512,7 @@
       "title": "Gulf oil recovery masks growing environmental crisis in Strait of Hormuz - Al-Monitor",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTmNPNUNXcDRyVG8xMDRpNDU3dGxhV3E3ZEF3Qi00SlpLdVZTMlRGYmVzNEFPd1JOeW14bVJoU2d6TktQVFh2RW1FU1dwdDhjUlkwckdNeUl3TC1wT3ZOdTdYX3N1cVVCU2hyNG1KOWVTTzI2SGh5S2t6V2t5R2VOSTAtY3BtajZSc3N5SnBDLTVaT2lhbmptektjcEdMMGFRMVU1bThRN1dOalVMUzRkWA?oc=5",
       "source": "Al-Monitor",
-      "published_utc": "2026-11-29T08:59:19+00:00",
+      "published_utc": "2026-11-29T08:57:30+00:00",
       "query": "\"Strait of Hormuz\" tanker",
       "verification": "unverified",
       "title_original": "Gulf oil recovery masks growing environmental crisis in Strait of Hormuz - Al-Monitor",
@@ -465,17 +575,6 @@
       "translation_status": "translated"
     },
     {
-      "title": "Video | Lewis Pugh Was Swimming In Strait Of Hormuz When A Tanker Was Hit, Fighter Jets Appeared Overhead - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcUhWM1dESlVyMV9uRTF2MkFBZUE4NF9abVc4Sk9kR2JUWHJwZlBPc05oQldQaGxvemVKVm9RNWptNkhYYWFUYjdidkZjdjlVc0NiYlVUSWNnT3hpUmJzXzhZWUpqcGl4aGhicEZGSGNpUzdUVWNGdGZ4dkhaY1p3NnYta0J6bVNnQmVoNFdwWkhyeGFnWFd3S0tjR2s2UGRQamFXV2VDSmE5bXhyb1FMY0pQbllRQTRuM0E2UEVVcXZleTZhZXpId0tnTQ?oc=5",
-      "source": "NDTV",
-      "published_utc": "2026-11-29T05:58:30+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Video | Lewis Pugh Was Swimming In Strait Of Hormuz When A Tanker Was Hit, Fighter Jets Appeared Overhead - NDTV",
-      "title_id": "Video | Lewis Pugh Sedang Berenang di Selat Hormuz Saat Kapal Tanker Ditabrak, Jet Tempur Muncul Di Atasnya - NDTV",
-      "translation_status": "translated"
-    },
-    {
       "title": "Iranian Leaders Vow To Break U.S. Naval Blockade After CENTCOM Disables Pacific Archer: 7 outlets compared - NewsCord",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU09DajJOZUhIbDI2Z29sVXpvRTJGN05aaUNMNG1yNmI3TDROR2JaZHJRR1FnaTNBNzRUUHB3MDNhMXVUVllNdHJVZzFwd2t1dW9ORWhZcHpoUU0yaFBqSEtwVXp1dHNWNVRyRWFMQlZEUFJpX2pMWEx2ZXNLbU9lWEs1UzFQN3ozbXZueXJxX3dvREpuMmQ3REdtYy1BdmQ5QzI4d2NuSFViMklVZmY3NGI4VmpqU1QwSnFaMUJKeWNKaThadDdHYkNsa3JfcFFiTTVkY2hzREtLSjlV?oc=5",
       "source": "NewsCord",
@@ -506,17 +605,6 @@
       "verification": "unverified",
       "title_original": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
       "title_id": "Iran menggunakan Starlink milik Elon Musk untuk membantu melancarkan serangan terhadap AS - The Washington Post",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran's navy says oil tanker caught fire after hitting naval mine in restricted zone east of Strait of Hormuz - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVHVDQnp0bjhVY0tienVFNkxtUEhKM3lwVmE0dVZBWkZIbU02UkNjaVRjemdOYXcxaS1NUzVoenpOWTZuMmJfV3c3WTE5ZVZVdGxyTVBVRTlfdUE0Q0lRSHBWRDhXMi1OZ2twVmszSGtoR1BpaWlCTTdEUnRlNmlNMWRYVXpYb21GRnNDTVFLZFpneXhKU0tjTzU5anN6Q21TWDlvQmdmZ2ZKSjYzZWdaNzVybl8tZUVZNjNYSHZSNm1LYXVSVTlVaXVySjVWRmpLejRJdUxIaUJhbFo1eWhuUnlXTHBOb3d5eFNGMTFzMkdrbzJ2LU1xenpsaw?oc=5",
-      "source": "ANI News",
-      "published_utc": "2026-11-29T05:00:00+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran's navy says oil tanker caught fire after hitting naval mine in restricted zone east of Strait of Hormuz - ANI News",
-      "title_id": "Angkatan Laut Iran mengatakan kapal tanker minyak terbakar setelah menabrak ranjau laut di zona terlarang sebelah timur Selat Hormuz - ANI News",
       "translation_status": "translated"
     },
     {
@@ -597,39 +685,6 @@
       "translation_status": "translated"
     },
     {
-      "title": "US Military Says It Disabled Another Ship That Tried to Breach Naval Blockade on Iranian Ports - ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2pXcTJmby1fTWxJZnNfMDUtM1RIc194ekdVZWN1MF9POEpHWFlndnNpb3Q5MkpWa0g4UDdOS3ZWS2VRUDBZTkxvRDd1TmZBT1RWLUZYbkswN1NFdGNFLWdxMS1RSGJRcy1pdEFWbGdheWF3ZEEtMWlublZJMjFyYTNJSG1KYkhIRmNDVkJhcXhVS0pQUlRFd1E2bVB4UWRZMzI1djN0Y3JKVjNramRZNDd2Um12OXJjV01mdHZ6clNxZw?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published_utc": "2026-11-29T01:52:30+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "US Military Says It Disabled Another Ship That Tried to Breach Naval Blockade on Iranian Ports - ASHARQ AL-AWSAT English",
-      "title_id": "Militer AS Mengatakan Mereka Melumpuhkan Kapal Lain yang Mencoba Menembus Blokade Laut di Pelabuhan Iran - ASHARQ AL-AWSAT Indonesia",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran’s Navy Says 1 of 3 Tankers Hit Mine and Caught Fire in Hormuz - https://houseofsaud.com/",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CbDdULTdhN0MzZEViRTVqYmR4cExFQXZSTEtXVGM1Z2t4eVRaMUdZMVFNUUN3a0Z4T0JMaTZ6MnlJSG5WUkIzNk9ZTElaMTZPSnpsWmFuQkNlV0Zzc1lMQWFCSHc0MGZnY2RR?oc=5",
-      "source": "https://houseofsaud.com/",
-      "published_utc": "2026-11-29T01:50:52+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran’s Navy Says 1 of 3 Tankers Hit Mine and Caught Fire in Hormuz - https://houseofsaud.com/",
-      "title_id": "Angkatan Laut Iran Mengatakan 1 dari 3 Kapal Tanker Menabrak Ranjau dan Terbakar di Hormuz - https://houseofsaud.com/",
-      "translation_status": "translated"
-    },
-    {
-      "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade - gCaptain",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWZLY0tJSTZ3c2pGNFFuLVl6T0xBcUMyWU5XMG10dndNVlZ6dDl1SDA2VHh1UXpMakgwSTExYkQyNDlpNXZ3ZmwzbUlZc1FJWjI4TkJFbng3c2ZKVHA3WmlHSHRhQ2xXNE1EMUpCUFIyZ2UzRS1CRGNrS0luNlpWVW9Jd2NwbE1PcVBQSFBuNXJ0ckhSajV0ZlJSaw?oc=5",
-      "source": "gCaptain",
-      "published_utc": "2026-11-29T01:16:14+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade - gCaptain",
-      "title_id": "AS Melumpuhkan Kapal yang Mencoba Meninggalkan Iran, Saat Teheran Bersumpah Untuk Melawan Blokade - gCaptain",
-      "translation_status": "translated"
-    },
-    {
       "title": "Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says - Fortune",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenhycS1NS0RaQUgyVGRscDdHY0ticm00dWRXWUFuSGlDUktpbVB4SXE1MHJFTG84Y3k4OFRETWgydUl4bEM5VFB1TDZtb29uZFVrZ3RSbG9TOC1SYzhkdDZXUGVxcmp6ZDA2OUhzaGlSV050SDlCelJwUF9rXy1nZ3hLTDRROGhKZ2taVTc3cG5oRjZ0OXc?oc=5",
       "source": "Fortune",
@@ -663,17 +718,6 @@
       "translation_status": "translated"
     },
     {
-      "title": "Iran navy says oil tanker hit mine, caught fire near Strait of Hormuz - Apa.az",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXlPQzVkXzhXSERKNVBva1ZSU0htN0ZPY0lfS1F3RlBOdDgwei1xX0J3UDZzbWlRU0NfdUMtQkQ0Sko2MkVfMlEta3hBeV9Ca2FnT0xXeGZXeW9tYkZieC1reUQwdjFOUkdFenVoMjF6OGFxM09xV05GWXpxLWhJMmdBZ2VXYVVCUUxCQ0Q0VDROdkY3eWNWYlNCUDBITEU?oc=5",
-      "source": "Apa.az",
-      "published_utc": "2026-11-28T23:15:00+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran navy says oil tanker hit mine, caught fire near Strait of Hormuz - Apa.az",
-      "title_id": "Angkatan Laut Iran mengatakan kapal tanker minyak menabrak tambang, terbakar di dekat Selat Hormuz - Apa.az",
-      "translation_status": "translated"
-    },
-    {
       "title": "Iran: Tanker hits mine, catches fire in Hormuz - Breakingthenews.net",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTlZ0U1NrRTYzbm1HbzRrMVdTS3l6NDBPWGRGbl94RWh3WkJ2bzZaOGg1QW1hR19kTWNUdWpNdmN3S1UyOERhZGlkNlZBS2lBN1BTTG1qQ0tvUTFXdzFMcExrbnNndkZ3eG9BN0t6eHhtdHRVQkphcGZNbFRrWXcyZkRfT2V2VU5NVG10YXMzUE9TcnZh?oc=5",
       "source": "Breakingthenews.net",
@@ -685,15 +729,37 @@
       "translation_status": "translated"
     },
     {
-      "title": "Iranian Commandos Recapture Two Oil Tankers 'While U.S. Personnel Sleep' In Rare Hormuz Raid - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaWZEMEs2VU1TXzVTMjI0Tzd2cFdKajFuS1NzRlpmMUF1a0NOVEpiY0gwN09XS3J0X0F5NU96ckVQQ2tWNWlYa3drRzV1Z0ttcVExeThHY0laZG5aZFk5NFpGUHpVcURIUkJZb0xPekI3VVVhQU1peVEtcXpiS3puQVZSSnBWWm1tZ2RlOGJzbEVZZ3YyWnNzYkJXR3ZvTU5yMGZrRENDUE9QV2N0a3dxWjRHMVdlNUR3c0FyRXlkNDRlT1lhVTlMSVdjSW1Pa19SX0J3UnQza1ZvbmhHLUZXYTExTWFZNjNyRWtDSF9saFJTaUlfWW5iTGVvU28tbEHSAYQCQVVfeXFMT3JPTmNKaEJtUFF3RGVJR3UxVWp5V212cEFtUFl1NUJDREJSUjRFWkZRXzQxSi0zNjRTR2NDOWk3QW5yUnA4TnBzeU5wWDBTNzNQMkNxNUhYemJPdW50UGI2TmpMaUZRc1dMdjNzcHFwSzE5dnY5SmpJZDJNdUdGbndDV2Vxenc1TjVydVV5TTZQUHRjYVA2MEFsVjdseEpSdmx0S2I1dUFrVFktSjJWLXZxZnhtX0lTMUpmNy1XaFBjZWdsSHhqNDhzYkliVmljblJ0aHFwS212TzgwLTlzMUVMa3Zzd1RzNVlrVkYxdU44M21ybC1uWDQ4WFZxVDlNeHY3Mzc?oc=5",
-      "source": "The Times of India",
-      "published_utc": "2026-11-28T21:00:08+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
+      "title": "Iran’s Artesh Claims Drone Shot Down Over Hormuz as CENTCOM Stays Silent - https://houseofsaud.com/",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoRWdRX3pjSnFTME1XcmY0eWR3dUI2M0ZJZmVSQUNseXp6WkxFdUFSdE5SS3VrNkpwMTM5T1ptc0Y4Rjltck9CTndfSzVOQWlrZVAwSHBXUHBKandiMGFNNjJkQ0VtUQ?oc=5",
+      "source": "https://houseofsaud.com/",
+      "published_utc": "2026-11-28T21:49:16+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
       "verification": "unverified",
-      "title_original": "Iranian Commandos Recapture Two Oil Tankers 'While U.S. Personnel Sleep' In Rare Hormuz Raid - The Times of India",
-      "title_id": "Pasukan Komando Iran Rebut Kembali Dua Kapal Tanker Minyak 'Saat Personel AS Tidur' Dalam Serangan Langka Hormuz - The Times of India",
-      "translation_status": "translated"
+      "title_original": "Iran’s Artesh Claims Drone Shot Down Over Hormuz as CENTCOM Stays Silent - https://houseofsaud.com/",
+      "title_id": "Iran’s Artesh Claims Drone Shot Down Over Hormuz as CENTCOM Stays Silent - https://houseofsaud.com/",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "U.S. denies Iranian claims over oil tankers, aircraft carrier strike - upi",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGJXejZoYWdBcmF6SjRpZWxieHhRXzZOSERaZWZlbWVRaVd3cTJrZ1J6VDJmNUg3MzdSVVQ5UndXRVZNTHk1ak1QLTdTMG5oRm1iblZwTnZzTG01UV9MSl8xOGV6Y3pVblo1QWZraUVwZEhoLXRmbHdFbWxMYVV2TmE1dGd4d1RRVUp30gGQAUFVX3lxTE9ZUmFQU01OOHZweWtJWGs0LTJ3eUtDdUl2ZUpSQTZlMHlTVFlIcFdNaTdnNDk1c3F2TlF1V0lTM0ZSaV81bzBFR0loNkM3NXBzYWFBMWVWZWUzN2R3SUVrX2Q0Y3IwOF9BRXM3OUd5NVFadGVqaUsxUldaS2NaNVRfSDU0UTNrVlFIQmF1ZkZNQg?oc=5",
+      "source": "upi",
+      "published_utc": "2026-11-28T21:38:47+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "U.S. denies Iranian claims over oil tankers, aircraft carrier strike - upi",
+      "title_id": "U.S. denies Iranian claims over oil tankers, aircraft carrier strike - upi",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "US Military Strikes Merchant Ship Attempting to Breach Iran Blockade in Gulf of Oman - Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DdlRrT0hUSm9ScE5GeHNxc0dUM1ZheWlsWXE1a2VXU1YwNDctY0NQcUxKYm9wUkxtSS1kLW9ZWlFKVm02dWxHX0lEOA?oc=5",
+      "source": "Kyiv Post",
+      "published_utc": "2026-11-28T21:28:28+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "US Military Strikes Merchant Ship Attempting to Breach Iran Blockade in Gulf of Oman - Kyiv Post",
+      "title_id": "US Military Strikes Merchant Ship Attempting to Breach Iran Blockade in Gulf of Oman - Kyiv Post",
+      "translation_status": "unavailable"
     },
     {
       "title": "US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices - Beinsure",
@@ -707,15 +773,15 @@
       "translation_status": "translated"
     },
     {
-      "title": "Oil Prices Rise After Washington Tightens Sanctions on Iran: 7 outlets compared - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnZ0NkZ6S0ZkTG5JQnBDdDkxWHYtMVFjbXlJM2p4WF9tM3piQVJRcUdLRWVHejN4NVpVSU0tbWlpRnV2YzdSdlR3RjBwdW9yNVJwTHllS21oX3Z6cnBOaVZROTY0TlZaZEZ4VDFGanVIOEIxek5EcURLRjM4d3k2ck81bFhjZGFQMXl5NXRGRkZJdGZnOHNxTWROSFhrODVqenNhZ0ZsbmFNb1lWSmhUSmpVMkF3c0FiVU40MEEtU0llT3JsVVZKRDIwLXJNQQ?oc=5",
-      "source": "NewsCord",
-      "published_utc": "2026-11-28T17:38:31+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
+      "title": "Did Iran hit the USS Abraham Lincoln? No, says CENTCOM, which calls the navy chief's claim fabricated - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObmNuQzB2WVI1SWl3cGNSQ3NoQ0lKR2ZTa1lxcmVnaVdUVFZMOVVxVXlGbXBjSFZlRV82VVI3NFRBUkljTkFuYVRibVBGZGlsOENWc0w3WmNZZVBLT0U5bTFEZGRJLUFYcjFnLWVnQ1J6b1VFMmNtSTRxbHUyakFRM1RvRHphUHRJS3pKNFVES3g1clFhTUJlMEk2dTlNYnVCWHZyQXJnMWxEbFFKOVJVQkkxQ1A?oc=5",
+      "source": "Nacionale",
+      "published_utc": "2026-11-28T19:37:12+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
       "verification": "unverified",
-      "title_original": "Oil Prices Rise After Washington Tightens Sanctions on Iran: 7 outlets compared - NewsCord",
-      "title_id": "Harga Minyak Naik Setelah Washington Memperketat Sanksi Terhadap Iran: Dibandingkan 7 Outlet - NewsCord",
-      "translation_status": "translated"
+      "title_original": "Did Iran hit the USS Abraham Lincoln? No, says CENTCOM, which calls the navy chief's claim fabricated - Nacionale",
+      "title_id": "Did Iran hit the USS Abraham Lincoln? No, says CENTCOM, which calls the navy chief's claim fabricated - Nacionale",
+      "translation_status": "unavailable"
     },
     {
       "title": "Iran War Day 274: U.S., Iran Trade Tanker Strikes - The American Conservative",
@@ -727,6 +793,28 @@
       "title_original": "Iran War Day 274: U.S., Iran Trade Tanker Strikes - The American Conservative",
       "title_id": "Hari Perang Iran 274: Serangan Tanker Dagang AS dan Iran - Konservatif Amerika",
       "translation_status": "translated"
+    },
+    {
+      "title": "Iran Accuses US Of Charging $2.5 Million Per Ship For Hormuz Escorts; CENTCOM Denies Claim - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaTNzM1psX0lzRGk3TXIyYXU3YkRRSFZRbkxJUGRTZDJlV1dkVkhTV21SM1A5dDBjTG8wSmV1QmNtb05sTF9UZU82ZHJCYkdwLVgzNk5OOTB1elJBQTFKdEF4bEFhTFB5bzJ2Z3JjTEJDOXVQM2RmQXZocVc2MzNLV29SVTBYakxpVG5LZGZaNzFzTTlOWklob0dYdUQwNG5kOXRSLVdwUTVsNl9kRjVCZk5FbzlmS3VScnlzUmd6QUZwNXNzV1V1VFp0T3RQY1NmOENaMDZZU2gtSkZwei1kaHJ1WXFmNk9wWFZDZnJIVF9waWkwbGVJTDdBMUxvZ9IBgwJBVV95cUxNZ0FTTnRTRnNOdmxZdDZydEppY2NoTVotLTBRVDl6TW1Yb1piSXNaS0lsVE4tcWc3NU9ndlc5R09INThITFZhdnNiR2M4VkJwQjBKYll1Qm5yeTJINTlic2U4WEpMMlNfSW5vQnYzTUlWcWFZNThTRDJ2VDZfMXBkVHZiVGhIQV9aZmw3ZTJiUFdCWnNWN3BCQ0xvb01qM1J6ZHdDT09OUjdqT1RyX3FpOC1LSEV5Z0M3aGxCSC01aldjdXZ3LVB1Sm1jZEpCMWJRTnk5YVQ0UjlzNnRvM3RXekZCNENKZ1AzaHo3Nk9YeER0VGR4SGVUX2VwQzJMdlVuRk5Z?oc=5",
+      "source": "The Times of India",
+      "published_utc": "2026-11-28T15:23:55+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "Iran Accuses US Of Charging $2.5 Million Per Ship For Hormuz Escorts; CENTCOM Denies Claim - The Times of India",
+      "title_id": "Iran Accuses US Of Charging $2.5 Million Per Ship For Hormuz Escorts; CENTCOM Denies Claim - The Times of India",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "CENTCOM rejects Iran navy chief's claims on USS Lincoln and Hormuz tolls - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcm5WNVdTX0FWSHVySUlObXVvVVl1VUNkaVlnZFo3WHVSV0RiYUpETjJtUjBackpodGNxdFF1Q09WalppeG5uQmRoWTM0bDBGa2JSUGtNSjFjYlQxazhlX000NnMtVGdSazZ1eldBSjMwMUJHcEpDMlJOZm9PNGhsaEVLdF9rcy1CdW4zNHFjT1ZPVE5lcFNF?oc=5",
+      "source": "MLQ.ai",
+      "published_utc": "2026-11-28T14:31:08+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "CENTCOM rejects Iran navy chief's claims on USS Lincoln and Hormuz tolls - MLQ.ai",
+      "title_id": "CENTCOM rejects Iran navy chief's claims on USS Lincoln and Hormuz tolls - MLQ.ai",
+      "translation_status": "unavailable"
     },
     {
       "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls - CNBC",
@@ -751,6 +839,17 @@
       "translation_status": "translated"
     },
     {
+      "title": "IDF on high alert for Iranian attack amid CENTCOM coordination - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VdmNoaFRTYk04S2N0andBc1dTMFFuMXE4bGlHMnVjdTNEbFpOX2YwRkx1ZkV6RndYUVlaVjdPcVdoU0VJejJ1UlNmT1RZSjh2XzRwd0xpUXRuTFd6YXdYRDdTQlNDOUFsMnN4bWdR?oc=5",
+      "source": "The Jerusalem Post",
+      "published_utc": "2026-11-28T12:43:12+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "IDF on high alert for Iranian attack amid CENTCOM coordination - The Jerusalem Post",
+      "title_id": "IDF on high alert for Iranian attack amid CENTCOM coordination - The Jerusalem Post",
+      "translation_status": "unavailable"
+    },
+    {
       "title": "Hormuz Oil Throughput Falls to 54% of Prewar as Ship-to-Ship Route Hits Limits - https://houseofsaud.com/",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91RnJTSnRPcm5mQnhTZU9URkVlQ1ZqYkV0eWxTazNKUkx1LW01M0gxV21aQjlPRzk4QkVJblBFeTZnSXo1eW90MEUya3BMUTBJYlI0SC1UbjlES2VOLVZaaW93THpRaXBKQjgxek5MVUs?oc=5",
       "source": "https://houseofsaud.com/",
@@ -771,6 +870,17 @@
       "title_original": "How the Strait of Hormuz Crisis Proved Energy Independence Is a Myth - The National Interest",
       "title_id": "Bagaimana Krisis Selat Hormuz Membuktikan Kemandirian Energi Hanya Mitos - Kepentingan Nasional",
       "translation_status": "translated"
+    },
+    {
+      "title": "US CENTCOM denies Iranian claims and accusations - Al Arabiya English",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR05kWmw4Nkc4anhtTFZoc2pzcVVzcmlfS2ppc1VQNzFmU2JxZU52MHJWNS1qWEVuUWxYU0Y0dVE3VFlPak41QTN5Z1JmaXM5bjJ3YldrNTM5NGNwcGZkVy1XOXFmRkhvd2NBQ28zOHNqMjIzVVd4V3BIRWI5dmRvQnFOTndFcF9ZLVdsSmVuWVFjZ2xPZDlBYzIza0wya0J5NlHSAacBQVVfeXFMT3JUTWFZaEVjbGszclhGUUxaNDIyd0ZKY0NKN0o2RjRsRnVFYkFHTTMwOTdqa3dkM0NVcmVrdDQzNkhjZjJoZFBhQldHdXRFLVBhODFza2Z3Zll2Vm5CRzI0NGx6aTFZQ3Z1NXEtYkFudU5HNVlDV3VydFEzQ2Uzd2RiVXhSc0E2MmVYX1VVR3JGQUR1V1VxM0ZBT2dERkU0Rlp6WnYycGc?oc=5",
+      "source": "Al Arabiya English",
+      "published_utc": "2026-11-28T11:02:00+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "US CENTCOM denies Iranian claims and accusations - Al Arabiya English",
+      "title_id": "US CENTCOM denies Iranian claims and accusations - Al Arabiya English",
+      "translation_status": "unavailable"
     },
     {
       "title": "Iran Begins Launching Repeated Strikes on Commercial Ships in the Strait of Hormuz - SFG Media",
@@ -795,6 +905,17 @@
       "translation_status": "translated"
     },
     {
+      "title": "U.S. Central Command Rebuts Iran Navy Chief's Claims on Ship Seizures, Carrier Strike, and Hormuz Fees - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUdfV3hLaFgtOWZobzZqV3NBMDNVeUZoczBWM1kzNmlEemo5NDd5eV9ELWppMjB2NFJ5YncwYzBQVUdfVy1Ibmlka2laRGVpdmhyZTdDSzEwMUxGQWNCZVJIUzRPSTZnOWpkNE1PN0lpQ0NmQkw1QnBFVlZFSFdaNTZOQTNmZjIyb0xPV1dvTU0?oc=5",
+      "source": "Briefs Finance",
+      "published_utc": "2026-11-28T10:16:24+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "U.S. Central Command Rebuts Iran Navy Chief's Claims on Ship Seizures, Carrier Strike, and Hormuz Fees - Briefs Finance",
+      "title_id": "U.S. Central Command Rebuts Iran Navy Chief's Claims on Ship Seizures, Carrier Strike, and Hormuz Fees - Briefs Finance",
+      "translation_status": "unavailable"
+    },
+    {
       "title": "Nine months into Iran war, why US Hormuz insurance plan is still idle - Al-Monitor",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3BxSHRSNnpLNzJYS3VxYWpjWG5qclJrTjhiZWVRa0JIU1ZidWlVZno2c2hXNUczX2dCUFJ0ZXFaOFpKYVhwb0NyZW9hd0FFOUI0NUF0TEJsQmdMYktYT0R6ZHBydTBKRXNQdWNGUTdTdXBmZXplYjg2YzBWRUZaMjNPdnl5cFhkX0lKcDFtTnJMTllUQ2V0dmtVVk5LZFBzQlZlOWdVMEw?oc=5",
       "source": "Al-Monitor",
@@ -804,6 +925,39 @@
       "title_original": "Nine months into Iran war, why US Hormuz insurance plan is still idle - Al-Monitor",
       "title_id": "Sembilan bulan setelah perang Iran, mengapa rencana asuransi Hormuz AS masih menganggur - Al-Monitor",
       "translation_status": "translated"
+    },
+    {
+      "title": "U.S. says it disabled merchant ship attempting to breach blockade on Iran - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX3NoN0VnbllnSFBrYWJxYmNDeGQ3NTBvNXBGN0FzOW1hZWVLaHVXSjRJb1NiM0JYdFRneG5GS1VVemhRSWJOb0NCRFNrUktxdHFkTHhweVY1Ym1zZDBsM1BCcTFEYjlYR0NHQ1ViOHk3b2FPV0Z0RzhGUjF3RG9ROVJGVWRzM3VCNGJRX1BGM1d6NzZpWEhmUG1Ja3M5WkY4TW5nampINTRIWS01ck1sU1l6NkFfOGwwUExSa2c0ZTEydw?oc=5",
+      "source": "巴士的報",
+      "published_utc": "2026-11-28T09:00:00+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "U.S. says it disabled merchant ship attempting to breach blockade on Iran - 巴士的報",
+      "title_id": "U.S. says it disabled merchant ship attempting to breach blockade on Iran - 巴士的報",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "US military rejects Iranian claims of attack on aircraft carrier Abraham Lincoln - Arab News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWU1vSFFpcmk3c2pESE5DLThnOFRfa1pnMzBzMk9oYWZIdlpBT1ZRZ3hJVXRUUno5QTNNZkt2VnVueTNSdHhSZGRUNGRrb0RyTVluNVhLbEhZZlMzM3pxYTd5TlpwNVlaOEZiTFdfaEtjeUhXa0VqN2hNcDZpYkt2SnBGM2VQaWM4UWJDclFPZ1VuMWRMR1NBcW1tZGI3dUFJLW00V3dlYWxnNUNGM0FleDFPVjNlcXN0Qy0zV2ZSSjlYNDQ?oc=5",
+      "source": "Arab News",
+      "published_utc": "2026-11-28T08:19:35+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "US military rejects Iranian claims of attack on aircraft carrier Abraham Lincoln - Arab News",
+      "title_id": "US military rejects Iranian claims of attack on aircraft carrier Abraham Lincoln - Arab News",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Why did the US strike a ship in the Gulf of Oman? CENTCOM says Pacific Archer tried to run blockade - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdG5QNXc3N2N5bXlrd0d1dE1IZ253eHhpNEtodTZ1QXA3UGRjLXp5UFF1Vl8wTHNJSUZvdVlId1YtT3NIOEFGVmNPQlhsWFZlZTd0ckxsUTdSMjd2dlBRdjUwMjBObGhtM2xleUxNVzRzZXh3Q25zYW5lUUM4TUtpTWpnbWZGbVlNRzRnN2hZQkdhVlRSVnZQSVB1TTBFRFM4UjFWVlhUc3JoOTh5VDBv?oc=5",
+      "source": "Nacionale",
+      "published_utc": "2026-11-28T07:29:02+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "Why did the US strike a ship in the Gulf of Oman? CENTCOM says Pacific Archer tried to run blockade - Nacionale",
+      "title_id": "Why did the US strike a ship in the Gulf of Oman? CENTCOM says Pacific Archer tried to run blockade - Nacionale",
+      "translation_status": "unavailable"
     },
     {
       "title": "IRGC Reports Two Tanker Explosions Near Strait of Hormuz - WANA News Agency",
@@ -817,6 +971,61 @@
       "translation_status": "translated"
     },
     {
+      "title": "US dismisses Iran’s Hormuz claims as ‘fabricated lies’ - The New Region",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVU1xTlFzaU5iWEkyNjZWa21FSzBDWGp6eHFvNlVPVm41ZS1BRjhObldPeEhjTHdnNUs0ZGRIZ3h2Vy14V2owZ0syMDlsWHMzWVFRUUpJYllJVUpKVTNINlRFMG8tVFV1Ykp3Znp0dlBWUExfQmV5TWUxdWpoMXFwWlF3ejBHbGQwc1hqVExrMzJxdw?oc=5",
+      "source": "The New Region",
+      "published_utc": "2026-11-28T06:15:51+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "US dismisses Iran’s Hormuz claims as ‘fabricated lies’ - The New Region",
+      "title_id": "US dismisses Iran’s Hormuz claims as ‘fabricated lies’ - The New Region",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "CENTCOM Calls Iranian Official’s Claims “False” - 8AM Media",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51aC1nd0NDYkhndERQUklwaUItR2ZYREloY1l3N1JOcVlQcFZHdXZrZlFlWWxxRzNQZ196Y09xU2dsNm1XV1IzT1IyODBCNVp5cVg0MkpWTXBKWHNteEZmdWp2dFluU3p3c2s4MzNaUjE?oc=5",
+      "source": "8AM Media",
+      "published_utc": "2026-11-28T05:39:46+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "CENTCOM Calls Iranian Official’s Claims “False” - 8AM Media",
+      "title_id": "CENTCOM Calls Iranian Official’s Claims “False” - 8AM Media",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Hormuz shipping faces repeat Iran strikes as tanker traffic remains disrupted - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0EzUFgxd2JWcE1DSkVXN3J2SkJjcEZTSXFMaEI4bWRzVVhXRUxKU19YZ1VzdFF5T095SjNBSkJyYlFXUU1MQ0xITWtSM0t1ZUZLV0dTM21tYndqdjRMN3AyUVh0NUlzT051M25KbzdQT3ZBWGw3dmlqOW9fX2FSREJNd1BNVlJtR3R5WW82TTNKNGJHN21YaVhZUWJyUQ?oc=5",
+      "source": "Traders Union",
+      "published_utc": "2026-11-28T05:39:24+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Hormuz shipping faces repeat Iran strikes as tanker traffic remains disrupted - Traders Union",
+      "title_id": "Hormuz shipping faces repeat Iran strikes as tanker traffic remains disrupted - Traders Union",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "Centcom rejects Iran's claims on warship attack, Hormuz shipping charges - Middle East Eye",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMUxCRVFPWDl6UmtyMTZldkZxS0VBRExHLVRTOFhWdXhCTl82UjczVDNZa1VGNjlLWVJwamczeUJCdHdFSHFRSXhOVXRyMk9lZVpxekJBY1AyOEdJVENaMVhwVktPak5zQ0tRUVVLNV9VdnhlZ1BCb0NVcnlXaS1JaVpJeGtFemZiUDZ6QW0wUzcySkUyc29qTndSSTBoajVtY3dZeFhKQ0dYUnFNNXpWekNxQ0pzS05GMDkxRS1Ud1BkZw?oc=5",
+      "source": "Middle East Eye",
+      "published_utc": "2026-11-28T05:12:00+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "Centcom rejects Iran's claims on warship attack, Hormuz shipping charges - Middle East Eye",
+      "title_id": "Centcom rejects Iran's claims on warship attack, Hormuz shipping charges - Middle East Eye",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "US disables commercial ship after attempt to breach Iran blockade - MorungExpress",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY2tUc0JoUU1xTUtXNE5OcW1RUTF2VkVPTjRsNTZGQko0SGQ3a3g0dnJJX1Z0RDRvdTU2d0YxTXdsY005SU1hd2FiTWR1SS1VZXhkNWJwX0pqR21HNENqUFdxTnZlOWQ2Q0RnZ0w0V2N3ejhQYnNFdjhXbFQzYzgzZ3lzaUlpZW9CZHpGV1JZU1VTUjBpNkRlLXdHSQ?oc=5",
+      "source": "MorungExpress",
+      "published_utc": "2026-11-28T05:03:35+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "US disables commercial ship after attempt to breach Iran blockade - MorungExpress",
+      "title_id": "US disables commercial ship after attempt to breach Iran blockade - MorungExpress",
+      "translation_status": "unavailable"
+    },
+    {
       "title": "Iran Says Two Tankers Caught Fire After Hitting Naval Mines Near the Strait of Hormuz - Latin Times",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkenFuWlBXR0xIYTRjcWtvc1AySWkwSm8tRTFUOTV4VWZLVmNfUGd2SzdaTE9QVndsZ0l3WWVfWEZnVTRsVk9UQnNqQ01vZklvSWhxUHpGWDFLd3YteVZtMzFWa1hWY25waVRELXlZNUM2UmJ0RWlBcGpn?oc=5",
       "source": "Latin Times",
@@ -826,6 +1035,28 @@
       "title_original": "Iran Says Two Tankers Caught Fire After Hitting Naval Mines Near the Strait of Hormuz - Latin Times",
       "title_id": "Iran Mengatakan Dua Kapal Tanker Terbakar Setelah Menabrak Ranjau Laut Dekat Selat Hormuz - Latin Times",
       "translation_status": "translated"
+    },
+    {
+      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzRHNFloazhBaUFycDBsWGVGbVhKQ3h2S1FEaG9MNDlLZUNnbzY4aHloeFI4RjlwOGFwQUowZHJ4aUtIcjZhOHZDd2FfMHN1aHBWSEpSYzBodXlOT3B4SWZBOUVCUzhaeTVSckxrVFBpVlQ5NnFwRDhYaUw3c3FKUDU0QUc?oc=5",
+      "source": "Financial Times",
+      "published_utc": "2026-11-28T05:01:32+00:00",
+      "query": "\"Strait of Hormuz\" tanker",
+      "verification": "unverified",
+      "title_original": "Iran hitting same ships twice to deter traffic from Strait of Hormuz - Financial Times",
+      "title_id": "Iran hitting same ships twice to deter traffic from Strait of Hormuz - Financial Times",
+      "translation_status": "unavailable"
+    },
+    {
+      "title": "U.S. CENTCOM Blasts Iran Over ‘Fabricated Lies’ on Tanker Seizures, USS Abraham Lincoln Strike & $2.5M Hormuz Toll - Defense Mirror",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYk5Lc2xDLXloSEVvZTlzM0ZYMExJbUFkMTZIVndBRDRsdWQyM280QXlkUGxLZnplMThJcExYbEZSaktvT1dMTVdXZGdGUzh1Q29wVnZTVzhsMC1FZ2FmREt2anRTVlM2SW1WV1ZNVVZtZlVldFlQV0tiT1NnRFl5cXQweTJVWDNPdVV4VkhEWXFKRXhvVkRFb01MZmxfcFF1UnR0OXl2VjdYVlhKbURXQUo0U2NRbjZ2OGJiZUhJU0hLTDJ5MmU4REpsb09ZczE1Z2JaM1RRSHNwUVczZlM4aFNSNFpfZHdQSldn?oc=5",
+      "source": "Defense Mirror",
+      "published_utc": "2026-11-28T04:46:13+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
+      "verification": "unverified",
+      "title_original": "U.S. CENTCOM Blasts Iran Over ‘Fabricated Lies’ on Tanker Seizures, USS Abraham Lincoln Strike & $2.5M Hormuz Toll - Defense Mirror",
+      "title_id": "U.S. CENTCOM Blasts Iran Over ‘Fabricated Lies’ on Tanker Seizures, USS Abraham Lincoln Strike & $2.5M Hormuz Toll - Defense Mirror",
+      "translation_status": "unavailable"
     },
     {
       "title": "Two oil tankers catch fire after hitting mines in Strait of Hormuz - 巴士的報",
@@ -839,271 +1070,38 @@
       "translation_status": "translated"
     },
     {
-      "title": "US Central Command denies Iranian commander's claims about seized tankers, carrier strike, Hormuz toll - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWXZKQ0RlYTBuUDAzbWRKMThZVlNvWWVYUDVnMkU2TE8xMkxXWGpKUHlTZXFRbW10eTZENnhDS3lDSC10Z1J3ZUo2SmZqZERVME5tOV9jM1Z5anFhWVFLV0RILWw1SmVOMnVNTVVpbF9XclF2T3JCUE9uLWFnVTF5M2hha2pqNEhvNEpoUFYwMXBPcGJvS0lTcmNLYlFtV2tjb0lFWFF4aHA0MnVwdjJXUkMyU3dEVlh5em01QWYtT1RXTVlFcUtPSWo4N0N0WjF1c0QyNHF6LXVjbURNREwzR05EY21kUQ?oc=5",
-      "source": "Anadolu Ajansı",
-      "published_utc": "2026-11-28T02:54:54+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
+      "title": "US-Iran tensions: CENTCOM rejects Iranian military commander's claims over naval operations - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNXzVma056LVBGbWxuaVpxbjl2Y1hVZUFfTXNSc25vTWtwa1Y5RENIekdhTmJhRlltVklFZnFWOFhiTnExVzZnTll1VUo4bEJSeEtpLVc5bzhwZ3FQT0tsTnhnMTF6WGdkOUlrSF9EU0w4TVI0aDU0NFNhUjRoZTdRNXNyenFzMVVJM1hMOGZpTmxzbm0tXzF5ZGlmU3hHRkw5VDhEdUc3TmViTlhMb0VBUHpmVVdOTzNfbWVPNWYxei1Tck1TMmlrcG1IQWRpZ9IB4AFBVV95cUxOcm9rQndQNFUxV0xfYWFjdTE1N0xKV0gzS2NkSXlQQ0tUZVBOZFhOeEJsNHhpZTJ1TXRySC1nOWJheXlCcWVRN3gzRk9DT1lIVDZoaHJzRUhBRkNES2x4LUZhWDRuSk8zUkpSUDNkci1TN3Y2MHpmb2o2VV9INW9pWk5kTnc5Nm9lUF9jSTBwQnZnR00zY1lQNXJLbkVIR3JDV0l1ajhHR2IxdVFncTByWlFSRm5vM2U5cWJqak5zZzEtMEVUbWxyR2tVZXV1dUVnbjZrRXQ0R1BmTE1Xejg3dw?oc=5",
+      "source": "Gulf News",
+      "published_utc": "2026-11-28T03:25:33+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
       "verification": "unverified",
-      "title_original": "US Central Command denies Iranian commander's claims about seized tankers, carrier strike, Hormuz toll - Anadolu Ajansı",
-      "title_id": "Komando Pusat AS membantah klaim komandan Iran tentang penyitaan kapal tanker, serangan kapal induk, dan korban Hormuz - Anadolu Ajansı",
-      "translation_status": "translated"
+      "title_original": "US-Iran tensions: CENTCOM rejects Iranian military commander's claims over naval operations - Gulf News",
+      "title_id": "US-Iran tensions: CENTCOM rejects Iranian military commander's claims over naval operations - Gulf News",
+      "translation_status": "unavailable"
     },
     {
-      "title": "IRGC says two oil tankers catch fire after hitting naval mines - Middle East Eye",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTk5fTk9XemFCYkt4SWFyUXV4Yng4Snpab0pSNktDajVPcF9teGRySU5Ha1Q4NFZGOVhIMnRrczdjZlMxalIwZjg1OUNWUldLZVBLcUEzZ0NUT0NZR0loWXlrUjhNUHpUeGpZcUtIaV9TTk56WnNfcWwzUDZ1UnZjNzY5SWtIRVpoVXY5SGI1V0Zremo2RXlHbVJHSDl1QXc2Qkl6VVh1a1MtX3JKb1RiNE5MR1JXTzVCRVcw?oc=5",
-      "source": "Middle East Eye",
-      "published_utc": "2026-11-28T00:06:00+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
+      "title": "US strikes cargo ship it says tried to breach Iran blockade - The Malaysian Reserve",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR3plQy1qamJMUDMxZzllQy1jS1plRFBnV0djQWhRdkt1OHAyMWMwMjBhN0VzdHFXTXpzSmNKUVJBYVA2OU9IOUcyUkVzVnRUNHdNTG5RdzZyeHhnZks4V1ZsTzVuZld2WUlQWjM3STNMc0NDdElPLTJPSnp5R1YyM1JJUVFvTHNIV09iSEdhX3ljUmQtc1Fidk1QTURNdm5TZDhNX3RB?oc=5",
+      "source": "The Malaysian Reserve",
+      "published_utc": "2026-11-28T03:03:29+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
       "verification": "unverified",
-      "title_original": "IRGC says two oil tankers catch fire after hitting naval mines - Middle East Eye",
-      "title_id": "IRGC mengatakan dua kapal tanker minyak terbakar setelah menabrak ranjau laut - Middle East Eye",
-      "translation_status": "translated"
+      "title_original": "US strikes cargo ship it says tried to breach Iran blockade - The Malaysian Reserve",
+      "title_id": "US strikes cargo ship it says tried to breach Iran blockade - The Malaysian Reserve",
+      "translation_status": "unavailable"
     },
     {
-      "title": "900 Percent Jump in War Insurance Costs for Oil Tankers Following Disruption in the Strait of Hormuz - ABNA English",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONm5pMzZfWHl0YVRCUks1bnBIejRoMmtYeWhaMTR3a1lYY1g0bU5hVENsTGJTYjROcHNYSTVkellZaDZ0T29PVnBaQWttVUlPTlhOTkZqTGZJUXhFb3ZMYTFhUkt0dHR5OHZFMk1jbEh2VWRTdmM3WVNyNVhULV80NHR2ZXd5NG5GbzZyNXNUZXVjdzYxQV9uSU1lOEtPQUl6QVE?oc=5",
-      "source": "ABNA English",
-      "published_utc": "2026-11-27T22:39:00+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
+      "title": "CENTCOM rejects Iranian claims about tankers, carrier and Hormuz toll - Operativ Məlumat Mərkəzi",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2NGNmJWT3hhTjJ6VzgySFBFdHZ3LVhXSGlhYUlRT1NrTVNYU3hKa3JvNnlRWkZScVY5T3pqenFWSy1nWG1zTkVIYlNlWnQ4My1SS0toLVUya3RDenB3bUY0SWdTbU1pQWtYdVBBbFZRVGFuUmNlbFF6cDYtWkNBQmJYSWl2b1ZQMlZxNjJVcUtoUnh1Ty1UaDVvckY0OTdJZ2hxLThmTQ?oc=5",
+      "source": "Operativ Məlumat Mərkəzi",
+      "published_utc": "2026-11-28T03:00:27+00:00",
+      "query": "\"Iran\" \"CENTCOM\"",
       "verification": "unverified",
-      "title_original": "900 Percent Jump in War Insurance Costs for Oil Tankers Following Disruption in the Strait of Hormuz - ABNA English",
-      "title_id": "Lonjakan 900 Persen Biaya Asuransi Perang untuk Kapal Tanker Minyak Pasca Gangguan di Selat Hormuz - ABNA",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Tehran Refuses to Reopen Hormuz as IRGC Reports Tanker Explosion - Palestine Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEdwV3NtVHhNcmxjcjJ4b3ptc2hveENiNldWcC1jVHhWNHMtRmd4UGVCSGNjbFNNR0V1R0lTazY5SXhJQXZaZHJFZTBaUHhhcjQtTi1QaFZPaWFLYVZTbnZGU3Fwb3c2NmQtN29ZWnA5QXdwd0VWVVlRYk41TThDTlp5UVJ4MWxzRTNIU1BYdXVNa3M3ZzVYSTI5NGxxS05ia0E?oc=5",
-      "source": "Palestine Chronicle",
-      "published_utc": "2026-11-27T19:59:44+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Tehran Refuses to Reopen Hormuz as IRGC Reports Tanker Explosion - Palestine Chronicle",
-      "title_id": "Teheran Menolak Membuka Kembali Hormuz karena IRGC Melaporkan Ledakan Tanker - Palestine Chronicle",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Strait of Hormuz Flashpoint: Iran Claims Five Tankers Hit Naval Mines in 48 Hours as Oil Prices Jump - Envanter Medya",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTllY3RsQnkxQnAwVkZyUHBma3FYRjIyN0tHY0xYTHB5T1VMNjZfVk1ucHl4alZ4RHpCaWl1bWppVXpUTFRlbzhyMG9HVFFLSFJTNWNkbjg4dnFlY2Z3R1RweDZWdFduRm1YbWJrdnVHSmQzRlUyQUoxYll0NndUTzZhZUM2OU0?oc=5",
-      "source": "Envanter Medya",
-      "published_utc": "2026-11-27T19:28:50+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Strait of Hormuz Flashpoint: Iran Claims Five Tankers Hit Naval Mines in 48 Hours as Oil Prices Jump - Envanter Medya",
-      "title_id": "Titik Nyala Selat Hormuz: Iran Mengklaim Lima Kapal Tanker Menghantam Ranjau Laut dalam 48 Jam seiring Melonjaknya Harga Minyak - Envanter Medya",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Pentagon Weighs Future of Iran-Damaged Bahrain Naval Base - Newsmax",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFF6QW1uMVhKR2x0RDB3WE5TQjZadHViVXFaOGtVMjNObFhjQ0JaUUMwRXpaczlwN0dfMmpIajl1MW5weVd5a25IRmtxRE90YjdWVXJNM0ZkcV9uVko5WWh1QklIektpbW15Z2FndlpDS0lPQTBVWFNQRi1JNi13NG4zTEo?oc=5",
-      "source": "Newsmax",
-      "published_utc": "2026-11-27T19:23:11+00:00",
-      "query": "\"Iran\" \"Pentagon\" military",
-      "verification": "unverified",
-      "title_original": "Pentagon Weighs Future of Iran-Damaged Bahrain Naval Base - Newsmax",
-      "title_id": "Pentagon Mempertimbangkan Masa Depan Pangkalan Angkatan Laut Bahrain yang Rusak oleh Iran - Newsmax",
-      "translation_status": "translated"
-    },
-    {
-      "title": "World news today: Iran Hormuz tanker claim, Kuwait summons envoy - DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tVi1CRmpGaVJOa2lZTHFLNERuRF92clZqRU1HQ1luMDlJcUJHQ01CSTFobkFUT3QxTUFaTjM3bTNfb0Vna2pXd1hzSVM0NVpuSUkzdGNwQjZEVjFkbXd4UXZHLXJ0VGZRRWxWd1B3a05qWEhDTEROTGhLem4?oc=5",
-      "source": "DNE Africa",
-      "published_utc": "2026-11-27T19:21:00+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "World news today: Iran Hormuz tanker claim, Kuwait summons envoy - DNE Africa",
-      "title_id": "Berita dunia hari ini: Klaim kapal tanker Hormuz Iran, Kuwait panggil utusan - DNE Afrika",
-      "translation_status": "translated"
-    },
-    {
-      "title": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDNxUmhfQTJHSHlfSlBjMjljTFEtaUJvdXpHQVROM08zYkMzRUluRHBlSnRkMzVMY3M1WmdYZXpCZjFxYUpteVRTczMzNHlxVm5ReTdTZTAtUkpLQnAxbjlOaDNVVlZYQUxkTVRrVVJORVdHSGhSZEJQUm9vRXE4Tm5fU19CcENJd0ZzVTRQVGhsVTZTQVVCU095Qm9DSDgzTWo1OFF1emNjLTlIUEdjNGRrcW5rSUxn0gG-AUFVX3lxTE9WanJuUmVjc3NDUUJtX1NOZXJVSm9GbXdKd3phb1RyZkppbnVERGczMEVwNW5NT3Y1WGd1bWlQRDdVMElxRjhCb1NGT1BHQXNmQ0tnbU1JRWdBeGhZNEY0MndWMzdVX0FvY2h2UXVOZkVHak1IRnY5R2ZFRWFMUEZYQ2Jyam9OZ01iaGc2cFNIT0IxZEdqVDVrdXFCX2MwRVhRZllwVXg3WVJxRU5rR3pxQlhKanpNTTJsY21keFE?oc=5",
-      "source": "Fox News",
-      "published_utc": "2026-11-27T18:48:07+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day - Fox News",
-      "title_id": "Militer AS melumpuhkan kapal tanker yang mencoba melewati blokade Iran pada Hari Thanksgiving - Fox News",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran’s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSk9NTlFNdnZKaTNNMG1Za3QxelVZVzdINElXWm1NLXFaT1I3b2w1eGhLOUYyUTA4Qy1BN2ZZM1RTQWJWSmdDRlY0OG9IeURFeElLUlhQYWlJd3ljbEg0SHpEUzlMXzdLbWF6bEJvWVVLbE5BLXVjWXFOeGFPRy1kNUMzVDZzaTdjUWhyWFhkR0RhZjFVVXRjLVB3dzkzNlUyR3BqTWcyYWVocXBNYW82TmJRQk1Tb195UzBhR2NSU0Y5Q1haUTRTbjYwODZ2WW5PcWxaY2FKQmwwYnpsUGgwMGpGWUV3VVQyb1E?oc=5",
-      "source": "NewsCord",
-      "published_utc": "2026-11-27T17:28:04+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran’s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord",
-      "title_id": "Pengawal Revolusi Iran Mengatakan Kapal Tanker Meledak Setelah Menabrak Ranjau Dekat Selat Hormuz: 16 outlet dibandingkan - NewsCord",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran claims tanker hit mine in Strait of Hormuz - LiveNOW from FOX",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QRHg5cHFLVTAxWnY2WXd3R0REM1pjU2R3ZDFfU1phZnZ4dW9aNzU5ckFEQndQWUZDS2piVEhUQV9Ta2dpVW5SSHhHQUNJSl9aMWZBajlEMUFmUERNbDVGN0R2Y9IBaEFVX3lxTFBHRTN4LXdWYlF3ZUp1Yk1sNkdFZ1hwVVRHa3dzdFB6NmpNY2dOblFmeGNMaWlYLXBxeUstR1QyUFEwdXlfREhMS1JqUk15Q3ExNzZ0U3hpbnVOdnkwOWNaWnVSTVh2OGpi?oc=5",
-      "source": "LiveNOW from FOX",
-      "published_utc": "2026-11-27T16:38:05+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran claims tanker hit mine in Strait of Hormuz - LiveNOW from FOX",
-      "title_id": "Iran mengklaim kapal tanker menabrak ranjau di Selat Hormuz - LiveNOW dari FOX",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran says oil tanker explodes after hitting naval mine in Strait of Hormuz - Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXgwZ1BDOFNBTGd3cUt4UldvTDZsVDhFRko4UURiMl82ZHN1WUktbXFpV3B5MUNKNFZ3THRYbHJJMzRMUkVPN1Z1UUNfeXotMHVNWjBaemlqQTAwZFhQcFMtRndKMjc3aXh2dUlYaTB4WUV4cVZIWDBVVS1CeGlBTEpKTk1NQ1ZwSXE0STNQOHBIS25hMTlQdW50OEhqNG1GV05fbHkwWFcyVzR2TzlvYnA0dzF4MWhvd0HSAb8BQVVfeXFMTTFZcUZ6SUdJdG91OHNuRVY5SUxocnFUR0NScVBGVFRXU2ZfNUhIVWs4cWUyWWhEUXl3ZmNLTG5iaEVqTWp1aWZSN3habGlHdEdDeXBJb2VzMGZJYVBBVmJXWkVLdW1PYUx5cmRVU2JySmJ1bkphcUp1SGFoejNxNUNsb1lZNFJ1c2RudERZcGVRMFdWcmRYQzNoLVVoMTVuS3VISkc3UE9kUnJNc1BULUNuX2VzZEIwQXNGYk85cWc?oc=5",
-      "source": "Middle East Monitor",
-      "published_utc": "2026-11-27T14:15:00+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran says oil tanker explodes after hitting naval mine in Strait of Hormuz - Middle East Monitor",
-      "title_id": "Iran mengatakan kapal tanker minyak meledak setelah menabrak ranjau laut di Selat Hormuz - Middle East Monitor",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran claims tanker hit mine in Strait of Hormuz - Egyptian Gazette",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDJMcGtEZG5fZ3luVC1qNFE5WUo3b1ZsLTVvTzlEUUVoMlIyWl9aUTVkb295aktuZWVFbU90Q3Z6aDV6aGNhZkdkTV9mZXFhaUlwN2dkbGs3aE9nOE4zWThRQ3RlMFZ3TEhPR01qclh4ZjlrQUpOeTBJYlRhbnlETi1PYjZicHN0aDFV?oc=5",
-      "source": "Egyptian Gazette",
-      "published_utc": "2026-11-27T14:11:51+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran claims tanker hit mine in Strait of Hormuz - Egyptian Gazette",
-      "title_id": "Iran mengklaim kapal tanker menabrak ranjau di Selat Hormuz - Egyptian Gazette",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran Claims Oil Tanker Explodes After Hitting Mine in Hormuz - https://houseofsaud.com/",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nRUU5bllEZFhsa19DMmJBZHJiRm1ZY3I3TkdNVVQwazVCTTRfU2taYlN6QjJIR0VmT0RDUlZlOThnbTlvcmNXN19WWUJYaXVMUldOTGd1em5kcXJxbVZkSXk5OTVVYXlGTlZKdkdIcWtiZw?oc=5",
-      "source": "https://houseofsaud.com/",
-      "published_utc": "2026-11-27T13:56:19+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran Claims Oil Tanker Explodes After Hitting Mine in Hormuz - https://houseofsaud.com/",
-      "title_id": "Iran Klaim Kapal Tanker Minyak Meledak Setelah Menabrak Ranjau di Hormuz - https://houseofsaud.com/",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Oil tanker catches fire in south of Strait of Hormuz - Mehr News Agency",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRG5qMFBoUDVVUjJlRnlwRDNGOXpjSFoySFQ1eWRWTTNTdTB6Q09LYU4wWUJtTU9zUU16b05oMWhvUWF3TmdDYjNUWmgzOVJWTmdEQldsMDdsU1BTeEtYblhyM1AySnVPeUsyUWJrNTRBYnNiODI1enNwaEo3ekl2Q0VJdWFjU2gzZk52a3ZaQmw0dw?oc=5",
-      "source": "Mehr News Agency",
-      "published_utc": "2026-11-27T13:45:00+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Oil tanker catches fire in south of Strait of Hormuz - Mehr News Agency",
-      "title_id": "Kapal tanker minyak terbakar di selatan Selat Hormuz - Kantor Berita Mehr",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Oil tanker hits naval mine while attempting to transit Strait of Hormuz, IRGC says - report - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lS203UndXM2Rmd3YtM0NoSjMwQTljUWJwc3JDcmNKRGRSRVJCNnNoaldHcTNRZ1dteC0tY3ZJNXd1ZVMtSjNURnZHUjBMdkt6cnhfMUhwbk1kd1o3MmVGWmF1UEZUWTNGOGc?oc=5",
-      "source": "The Jerusalem Post",
-      "published_utc": "2026-11-27T13:30:44+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Oil tanker hits naval mine while attempting to transit Strait of Hormuz, IRGC says - report - The Jerusalem Post",
-      "title_id": "Kapal tanker minyak menabrak ranjau laut ketika mencoba transit di Selat Hormuz, kata IRGC - lapor - The Jerusalem Post",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Strait of Hormuz tanker traffic rises despite escalating attacks - safety4sea",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUx1UjBQWVZ2cmtjaE9fTENnOVpUeGpPOUNtU2hTLW41WGpQRVFCRFNUYktpSXpnTWpUVG84ZWtRenFPdndIWHZtQmktWmg4Tk9ZT1ZjdEZHSGhxNFNGTWN2REtZVEp1d2ZNNkd1VlljemtjYlh5OHcwUDJnZE9BV2FzSU4tLU1waWw3a201cVJKUQ?oc=5",
-      "source": "safety4sea",
-      "published_utc": "2026-11-27T12:55:32+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Strait of Hormuz tanker traffic rises despite escalating attacks - safety4sea",
-      "title_id": "Lalu lintas kapal tanker Selat Hormuz meningkat meskipun serangan meningkat - safety4sea",
-      "translation_status": "translated"
-    },
-    {
-      "title": "The Pentagon Taps Ford and GM for WWII-Style Weapons Push as Iran War Drains Stockpiles - Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnhSSVJlVVlNbG9QTm9ieFR4MzIwYUVVUHNrX0VaTWVLWnFtWHBEaklQcWowM0JseHVIOXUzRmwyazVlN1Q4R1pIVm9qLTN6X1pvOVVCZDVIVmRqQml6Y0J5U3Z0WktjOFZ5R0FQM3Q0YVB4TDgyTGU3RVgxNXhKREl5ODB2OFdWOEE?oc=5",
-      "source": "Latin Times",
-      "published_utc": "2026-11-27T12:26:36+00:00",
-      "query": "\"Iran\" \"Pentagon\" military",
-      "verification": "unverified",
-      "title_original": "The Pentagon Taps Ford and GM for WWII-Style Weapons Push as Iran War Drains Stockpiles - Latin Times",
-      "title_id": "Pentagon Meminta Ford dan GM untuk Mendorong Senjata Gaya Perang Dunia II Saat Perang Iran Menguras Persediaan - Latin Times",
-      "translation_status": "translated"
-    },
-    {
-      "title": "IRGC Navy: Sea Mine Blows Up Tanker in Hormuz - تسنیم",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMG8wem5jUGN4TWtmZ3l5amlvWTVQVTF5RjQwUWUtOE5waGRxRkpreTM4ODJMMDRUMDVCNy1lcVR3M1JEcjV6YUlFLUZfOW43Qno1Q09zZ1VaZHVOUlZyUGR4NmZiaktpZUFabXc5VkxOaXFjSnMwLWhDWDdRN0JBb3UtQ3p2RXZQa3RweXZURjBvT256UE8yR3dPeVc3QdIBowFBVV95cUxQamFQbzMwMTZLa0tpSzNJRG0zcjdoVFZZRkxGUW1qQjFWTmNGUDljMnMzNHgyYmpobG9qckVDbHJzYnpFbF9fbjkydml6NmNhZ1NSczAtNXR4VzNWbU80SWdTYmdqX3BMblRWcjFHNkZIbDhRdUQ4aFRnX3o4Ni1zWHZlRUl1dG1GWVpqalIxcVE2Sk1pQlJScXoxWW1remdjZllN?oc=5",
-      "source": "تسنیم",
-      "published_utc": "2026-11-27T12:24:46+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "IRGC Navy: Sea Mine Blows Up Tanker in Hormuz - تسنیم",
-      "title_id": "Angkatan Laut IRGC: Ranjau Laut Meledakkan Kapal Tanker di Hormuz - تسنیم",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran Guards say tanker hits mine near Strait of Hormuz - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaFd5LVdBaW01Sjk2R1lDSEZpZVJHTGhWQ2V0NjJFSUNLMDU3Q0ZpbXJ4YjU2NkMyRktsYUlXZzFJVFhWNTUzRWhxNklKd3QzUTZqMEs1VTVNcE5seEl6YkJYMFNQc1FhcVk5Y3BvOGItUDlDU252N1h1OTY1U2FJc3A1SFdqQ0hBU0IzTWpIaXE3TV9Mcm1OTlRQNVNZYjg1LVE?oc=5",
-      "source": "The Times of Israel",
-      "published_utc": "2026-11-27T12:00:54+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran Guards say tanker hits mine near Strait of Hormuz - The Times of Israel",
-      "title_id": "Pengawal Iran mengatakan kapal tanker menabrak ranjau di dekat Selat Hormuz - The Times of Israel",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran Guards Say Tanker Hits Mine Near Strait of Hormuz - ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JWGwwUDdBZUhOVkVQZDRJaC1SMWxnVlAzcE1mM0NMTFRBcE5xVEplODhYOG1iNm5kLTAyeEhLRlc0YnpmNGY1bHA1Rmk0VG14?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "published_utc": "2026-11-27T11:57:05+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran Guards Say Tanker Hits Mine Near Strait of Hormuz - ASHARQ AL-AWSAT English",
-      "title_id": "Pengawal Iran Mengatakan Tanker Menabrak Ranjau Dekat Selat Hormuz - ASHARQ AL-AWSAT Bahasa Indonesia",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran Claims LNG Tanker Caught Fire After Hitting Naval Mine In Strait Of Hormuz - Marine Insight",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3VQRTJ1NnpRREt3QzYxTmo3RjFhT0pvZjlrOGFxOUlSSFpkaXppODR4Z1F0S0VfSy10dkxaaGtFaEFlTG1SNnZPa0JqOEkwSmpYUVZwODd1UE1nRWRVN09nNUVBNG9wQmpEdmNzZkplc3hpdi11d29fejBWTVJPWjJHcjhKTG9qdXhScXFONS1ITTBCUldMaW44RXRubzlCM2RTd0wyTlZkX2xkSWc?oc=5",
-      "source": "Marine Insight",
-      "published_utc": "2026-11-27T11:56:25+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran Claims LNG Tanker Caught Fire After Hitting Naval Mine In Strait Of Hormuz - Marine Insight",
-      "title_id": "Iran Klaim Kapal Tanker LNG Terbakar Usai Menabrak Ranjau Laut di Selat Hormuz - Marine Insight",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Oil Tanker Explodes After Striking Naval Mine North of Ghannam Island - WANA News Agency",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTk9QX2I4OUd3UXFPWFBJMkltYjZELWhDMVRGenRhM3NKdXB6WWEyMm93WGJOMks1RVVpOTh4bjd2SVlzdDkxaWhVenBlMmVGUEdYQTI3Zy1Jbl9LTWk2OTFVVUlDSU93ZlV3Q1ZGSFVWdW1iUm5nVzY3ZFNWMDBPS0xDT2pFMUZRY1daMVU4NmFyZ0U?oc=5",
-      "source": "WANA News Agency",
-      "published_utc": "2026-11-27T11:43:47+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Oil Tanker Explodes After Striking Naval Mine North of Ghannam Island - WANA News Agency",
-      "title_id": "Kapal Tanker Minyak Meledak Usai Menabrak Ranjau Laut di Utara Pulau Ghannam - Kantor Berita WANA",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Iran claims it recovered 2 oil tankers seized by US military - Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV0cwS1ptRnQzMFJjN0VnSE14VVk1UVNJRmtUXy1tS2t0Mjk0eFlveW9RNjcyVm56WE9lc0xtQjdPYUpCY2dDbXlSRjhRZFNBQ2w0eXQxOHJuZ2R1R21wZFM1LWJDd1NiSWxvUHdhSXJHTkJBNVY2bVhQVkw5OFVHQU5WNnI2MlNIMVRjTFFBT2cxdzZfb2tRTWExN29rMElDWFE4V2NhZ9IBrAFBVV95cUxOR2M4c0txMXVRVlo2b2FIZGdRTGZGMWFpVFRmY1dLaHVTdVBKdFNJbE9peDIxLUpoYjlKbzRXSFk3Ui1JSjhFZV9NNXh3UERyMUxTdmdWYkdGRDJzZ1RKQkgxX2RCT2VVR1I5eFdfZU9RWkx1ZVp6bEtvd0pacEFCejZvd0RnQUUxRkIxZjlvZzRNQ2Z4TkxDNWFLTFJ5SGVwcF9feFN1eE1keFVm?oc=5",
-      "source": "Middle East Monitor",
-      "published_utc": "2026-11-27T11:05:00+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Iran claims it recovered 2 oil tankers seized by US military - Middle East Monitor",
-      "title_id": "Iran mengklaim telah menemukan 2 kapal tanker minyak yang disita oleh militer AS - Middle East Monitor",
-      "translation_status": "translated"
-    },
-    {
-      "title": "Hormuz Tanker Traffic Picks Up Despite Rising Security Threats - Global Trade Magazine",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQU5pRk1CTW1UNGYxUWsyOHBoWGtMTlpDWF9SQWdLMWpuczVTcUNoMFdHN3FXdzZ4SW9IUkFuQTh5RU9oR3phaTU4Z09uNGptZTk3dFRnMk9vVXBaaEt6ZENib2k1Z1ZUOUpQa2VFeTFUaVZ5UkVKb0ozdUZDVEtIS0UzbW02YXBJTnRmUDN4R05UTFlkMVpCZUFB?oc=5",
-      "source": "Global Trade Magazine",
-      "published_utc": "2026-11-27T08:15:56+00:00",
-      "query": "\"Strait of Hormuz\" tanker",
-      "verification": "unverified",
-      "title_original": "Hormuz Tanker Traffic Picks Up Despite Rising Security Threats - Global Trade Magazine",
-      "title_id": "Lalu Lintas Kapal Tanker Hormuz Meningkat Meski Ancaman Keamanan Meningkat - Majalah Perdagangan Global",
-      "translation_status": "translated"
+      "title_original": "CENTCOM rejects Iranian claims about tankers, carrier and Hormuz toll - Operativ Məlumat Mərkəzi",
+      "title_id": "CENTCOM rejects Iranian claims about tankers, carrier and Hormuz toll - Operativ Məlumat Mərkəzi",
+      "translation_status": "unavailable"
     }
   ],
-  "errors": [
-    "\"Iran\" \"CENTCOM\": HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
